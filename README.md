@@ -2,7 +2,4 @@ Descrição: Criação de classes de equivalência, análise de valores limite e
 
 Tecnologias/Ferramentas:
 
-Test Design
-Classes de Equivalência
-Análise de Valores Limite
-Google Sheets
+Test Design, Classes de Equivalência, Análise de Valores Limite, Google Sheets
